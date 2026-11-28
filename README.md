@@ -23,10 +23,10 @@ I turn messy, real-world data (PDFs, scanned documents, transactional records) i
 
 | Project | What it does | Stack |
 |---|---|---|
-| **Document Intelligence Pipeline** | OCR and RAG pipeline that extracts, classifies and retrieves information from pharmaceutical vendor documents; evaluated end to end on OCR accuracy and retrieval quality | Python, OCR, LlamaIndex, open-source LLMs |
-| **Financial Report Parsing Framework** | PDF engine that parses multi-page financial reports into normalized, structured Excel files, with a batch-processing CLI built for reliability | Python, CLI, Pandas/Polars |
-| **Market Forecasting (Jane Street, Kaggle)** | Deep learning model for non-stationary time series on 4.5M+ records, with a high-throughput feature pipeline over 79 variables and 9 responders | Python, TensorFlow/Keras |
-| **AI-Generated Text Detection (Kaggle)** | Neural text classifier separating AI-generated essays from student writing, optimized for AUC-ROC | Python, TensorFlow, NLP |
+| **[Pharma Doc Intelligence](https://github.com/Ramadhanpembe/pharma-doc-intelligence)** | Splits bundled pharmaceutical supplier PDFs into separate documents, classifies every page and answers questions with page citations. OCR for scanned pages, runs fully offline on local LLMs. Built in a Pfizer-sponsored externship | Python, OCR, LlamaIndex, FAISS, llama.cpp, Gradio |
+| **Financial Report Parsing Framework** (private, built for work) | PDF engine that parses multi-page financial reports into normalized, structured Excel files, with a batch-processing CLI built for reliability | Python, CLI, Pandas/Polars |
+| **[Market Forecasting (Jane Street, Kaggle)](https://github.com/Ramadhanpembe/jane-street-forecasting)** | Forecasts a market return from 79 anonymized features on non-stationary trading data. Outlier-filtered XGBoost + LightGBM + CatBoost ensemble, knowledge distillation and lag-feature networks, scored on held-out future dates | Python, LightGBM, XGBoost, CatBoost, Keras |
+| **[AI-Generated Text Detection (Kaggle)](https://github.com/Ramadhanpembe/ai-essay-detector)** | Separates AI-written essays from student writing with a TF-IDF ensemble and a neural ensemble (FNet, BiLSTM, MLP). Best score 0.885 private AUC | Python, scikit-learn, LightGBM, TensorFlow/Keras |
 
 > More pipeline projects (GCP, Airflow, dbt, Kafka, Flink, Terraform) are on the way as I work through the Zoomcamp.
 
