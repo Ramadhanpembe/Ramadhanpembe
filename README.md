@@ -7,7 +7,7 @@ I turn messy, real-world data (PDFs, scanned documents, transactional records) i
 - 🔭 **Currently working on:** end-to-end batch and streaming data pipelines on GCP as part of the Data Engineering Zoomcamp
 - 🌱 **Learning:** BigQuery, Airflow & Kestra, dbt, Spark, Kafka, Flink, Terraform
 - 💬 **Ask me about:** n8n workflows and AI agents, Python data tooling, PDF/OCR extraction, SQL schema design, RAG with LlamaIndex
-- 📫 **Reach me:** [Email](mailto:ramadhanpembe9@gmail.com)
+- 📫 **Reach me:** [Email](mailto:ramadhanpembe9@gmail.com) · [viniralabs.com](https://viniralabs.com) · [Book a 30-minute call](https://cal.com/ramadhanpembe)
 
 ---
 
