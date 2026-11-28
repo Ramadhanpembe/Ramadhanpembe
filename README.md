@@ -1,15 +1,23 @@
 # Hi, I’m Ramadhan 👋
 
-### Data Engineer · Building data pipelines & document-to-structured-data systems
+### Data Engineer & AI Automation · Data pipelines, document AI and n8n workflows
 
-I turn messy, real-world data (PDFs, scanned documents, transactional records) into clean, reliable, analysis-ready datasets. I build Python pipelines and CLI tools, model data in SQL, and use LLMs and RAG to extract and retrieve information from unstructured documents.
+I turn messy, real-world data (PDFs, scanned documents, transactional records) into clean, reliable, analysis-ready datasets. I build Python pipelines and CLI tools, model data in SQL, and use LLMs and RAG to extract and retrieve information from unstructured documents. I also build business automations in n8n: AI support agents, scheduled reports and alerts, and document intake.
 
 - 🔭 **Currently working on:** end-to-end batch and streaming data pipelines on GCP as part of the Data Engineering Zoomcamp
 - 🌱 **Learning:** BigQuery, Airflow & Kestra, dbt, Spark, Kafka, Flink, Terraform
-- 💬 **Ask me about:** Python data tooling, PDF/OCR extraction, SQL schema design, RAG with LlamaIndex
+- 💬 **Ask me about:** n8n workflows and AI agents, Python data tooling, PDF/OCR extraction, SQL schema design, RAG with LlamaIndex
 - 📫 **Reach me:** [Email](mailto:ramadhanpembe9@gmail.com)
 
 ---
+
+## 🤖 AI Automation
+
+| Project | What it does | Stack |
+|---|---|---|
+| **[Shop support agent](https://github.com/Ramadhanpembe/n8n-shop-support-agent)** | AI chat agent for an online shop: order status and tracking, return and shipping rules, handoff tickets for a person. Only shows an order when the order number and email match, and falls back to a safe reply if the AI step fails | n8n, AI Agent, Gemini, data tables, Gmail |
+| **[Weekly sales report to Slack](https://github.com/Ramadhanpembe/n8n-weekly-sales-report)** | Monday report with week-on-week revenue, orders, regions and top products, alerts on revenue drops, CSV attached, and an error workflow that posts failures to Slack | n8n, Slack, JavaScript |
+| **[Invoice intake](https://github.com/Ramadhanpembe/invoice-intake)** | Reads invoice and receipt PDFs with Claude and turns them into validated JSON, with totals, dates and required-field checks plus cost per run | Python, Claude, JSON Schema |
 
 ## 🚀 Featured Projects
 
@@ -65,6 +73,9 @@ I turn messy, real-world data (PDFs, scanned documents, transactional records) i
 
 **AI & Machine Learning**
 
+![n8n](https://img.shields.io/badge/n8n-EA4B71?logo=n8n&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-D97757?logo=anthropic&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-8E75B2?logo=googlegemini&logoColor=white)
 ![LlamaIndex](https://img.shields.io/badge/LlamaIndex-8B5CF6)
 ![RAG](https://img.shields.io/badge/RAG-0A66C2)
 ![OCR](https://img.shields.io/badge/OCR-555555)
@@ -78,6 +89,7 @@ I turn messy, real-world data (PDFs, scanned documents, transactional records) i
 
 - 🔄 **Google Professional Data Engineer**: in progress
 - 🔄 **Data Engineering Zoomcamp** (DataTalksClub): in progress
+- ✅ **n8n Quickstart** (n8n)
 - ✅ **Meta Data Analyst Professional Certificate** (Coursera)
 - ✅ **TensorFlow Developer Certificate**
 - ✅ **Advanced coursework in Data Science & AI** (IIT Madras, Zanzibar)
