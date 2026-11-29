@@ -15,7 +15,7 @@ I turn messy, real-world data (PDFs, scanned documents, transactional records) i
 
 | Project | What it does | Stack |
 |---|---|---|
-| **[Shop support agent](https://github.com/Ramadhanpembe/n8n-shop-support-agent)** | AI chat agent for an online shop: order status and tracking, return and shipping rules, handoff tickets for a person. Only shows an order when the order number and email match, and falls back to a safe reply if the AI step fails | n8n, AI Agent, Gemini, data tables, Gmail |
+| **[Shop support agent](https://github.com/Ramadhanpembe/n8n-shop-support-agent)** | AI chat agent for an online shop: order status and tracking, return and shipping rules, handoff tickets for a person. Only shows an order when the order number and email match, and falls back to a safe reply if the AI step fails | n8n, AI Agent, Claude, data tables, Gmail |
 | **[Weekly sales report to Slack](https://github.com/Ramadhanpembe/n8n-weekly-sales-report)** | Monday report with week-on-week revenue, orders, regions and top products, alerts on revenue drops, CSV attached, and an error workflow that posts failures to Slack | n8n, Slack, JavaScript |
 | **[Invoice intake](https://github.com/Ramadhanpembe/invoice-intake)** | Reads invoice and receipt PDFs with Claude and turns them into validated JSON, with totals, dates and required-field checks plus cost per run | Python, Claude, JSON Schema |
 
@@ -75,7 +75,6 @@ I turn messy, real-world data (PDFs, scanned documents, transactional records) i
 
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?logo=n8n&logoColor=white)
 ![Claude](https://img.shields.io/badge/Claude-D97757?logo=anthropic&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini-8E75B2?logo=googlegemini&logoColor=white)
 ![LlamaIndex](https://img.shields.io/badge/LlamaIndex-8B5CF6)
 ![RAG](https://img.shields.io/badge/RAG-0A66C2)
 ![OCR](https://img.shields.io/badge/OCR-555555)
